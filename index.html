@@ -73,6 +73,12 @@ section>h2{font-size:28px;letter-spacing:-.01em}
 .tag{flex:none;font:500 12px "IBM Plex Mono",monospace;padding:2px 8px;border-radius:6px;background:color-mix(in srgb,var(--signal) 16%,transparent);color:var(--signal);min-width:66px;text-align:center}
 .tag.w{background:color-mix(in srgb,var(--warn) 18%,transparent);color:var(--warn)}
 .tag.a{background:color-mix(in srgb,var(--accent) 16%,transparent);color:var(--accent)}
+.certs{margin:0;padding:0;list-style:none;display:grid;gap:12px}
+.cert{display:flex;gap:14px;align-items:flex-start;background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:14px 16px;transition:transform .2s,border-color .2s}
+.cert:hover{transform:translateX(4px);border-color:var(--accent)}
+.cert b{display:block;font-weight:500}
+.cert .meta{margin:2px 0 0;font-size:13px}
+.cert .tag{min-width:78px;margin-top:3px}
 .str{display:grid;gap:14px;margin:0;padding:0;list-style:none}
 .str li{padding-left:18px;border-left:3px solid var(--signal)}
 .contact a{display:block;font-size:20px;font-family:"Bricolage Grotesque",sans-serif;margin-bottom:6px;text-decoration:none;border-bottom:1px solid var(--line);padding:10px 0;transition:padding .2s,color .2s}
@@ -85,7 +91,7 @@ footer{max-width:1000px;margin:auto;padding:30px 20px 50px;color:var(--muted);fo
 </style>
 </head>
 <body>
-<nav><div class="in"><b>P. Shinde</b><a href="#about">About</a><a href="#skills">Skills</a><a href="#education">Education</a><a href="#project">Project</a><a href="#contact">Contact</a><button id="theme" type="button" aria-label="Switch theme">Theme</button></div><div id="bar"></div></nav>
+<nav><div class="in"><b>P. Shinde</b><a href="#about">About</a><a href="#skills">Skills</a><a href="#education">Education</a><a href="#project">Project</a><a href="#certificates">Certificates</a><a href="#contact">Contact</a><button id="theme" type="button" aria-label="Switch theme">Theme</button></div><div id="bar"></div></nav>
 
 <main>
 <header class="hero" id="top">
@@ -124,6 +130,20 @@ footer{max-width:1000px;margin:auto;padding:30px 20px 50px;color:var(--muted);fo
   <li><span class="tag a">Ran</span>Security scans on target websites, with results reviewed</li>
   <li><span class="tag w">Learning</span>Improving my grasp of the architecture and of exposure risks</li>
 </ul></div></section>
+
+<section id="certificates"><h2>Certificates</h2>
+<ul class="certs">
+  <li class="cert fade"><span class="tag ">Security</span><div><b>Introduction to Cybersecurity</b><p class="meta">Cisco Networking Academy · 23 Oct 2026</p></div></li>
+  <li class="cert fade"><span class="tag ">Security</span><div><b>Cyber Security Bootcamp</b><p class="meta">LetsUpgrade · 26 Oct 2026</p></div></li>
+  <li class="cert fade"><span class="tag ">Security</span><div><b>Basics on Cybersecurity</b><p class="meta">LetsUpgrade · 27 Oct 2026</p></div></li>
+  <li class="cert fade"><span class="tag ">Security</span><div><b>Cybersecurity Analyst Job Simulation</b><p class="meta">Tata, via Forage · 15 Oct 2026</p></div></li>
+  <li class="cert fade"><span class="tag ">Security</span><div><b>Ethical Hacking 101: Beginners Guide to Ethical Hacking</b><p class="meta">Simplilearn SkillUP · 8 Oct 2026</p></div></li>
+  <li class="cert fade"><span class="tag ">Security</span><div><b>Introduction to Cyber Security</b><p class="meta">Simplilearn SkillUP · 3 Oct 2026</p></div></li>
+  <li class="cert fade"><span class="tag ">Security</span><div><b>OPSWAT Cybersecurity Fundamentals Associate (OCFA)</b><p class="meta">OPSWAT</p></div></li>
+  <li class="cert fade"><span class="tag a">Code</span><div><b>HTML &amp; CSS Bootcamp</b><p class="meta">LetsUpgrade · 27 Oct 2026</p></div></li>
+  <li class="cert fade"><span class="tag a">Code</span><div><b>Python for Data Science (Basic)</b><p class="meta">LetsUpgrade · 27 Oct 2026</p></div></li>
+  <li class="cert fade"><span class="tag w">Other</span><div><b>Trading In The Zone – Elementary</b><p class="meta">GTF – A Stock Market Institute</p></div></li>
+</ul></section>
 
 <section id="strengths"><h2>Strengths</h2>
 <ul class="str">
@@ -165,6 +185,7 @@ footer{max-width:1000px;margin:auto;padding:30px 20px 50px;color:var(--muted);fo
     ['[ok] role: ECS engineering student, year 1','ok'],
     ['[ok] focus: web application security','ok'],
     ['[ok] skills found: 12','ok'],
+    ['[ok] certificates: 10','ok'],
     ['[ok] project: CyberVerse','ok'],
     ['[..] learning: SQL injection, port scanning','am'],
     ['',''],
